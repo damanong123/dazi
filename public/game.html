@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>打字测速训练 - 游戏</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container game-container">
+        <header class="header">
+            <h1>⌨️ 打字测速训练</h1>
+            <div class="game-controls">
+                <button id="back-btn" class="btn btn-secondary">返回主页</button>
+            </div>
+        </header>
+
+        <main class="game-main">
+            <div class="game-info">
+                <div class="info-item">
+                    <span class="info-label">模式：</span>
+                    <span id="game-mode" class="info-value">限时模式</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">关卡：</span>
+                    <span id="game-level" class="info-value">1</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">时间：</span>
+                    <span id="game-timer" class="info-value timer">00:00</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">速度：</span>
+                    <span id="game-speed" class="info-value">0 字/分</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">正确率：</span>
+                    <span id="game-accuracy" class="info-value">0%</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">错误：</span>
+                    <span id="game-errors" class="info-value error-count">0</span>
+                </div>
+            </div>
+
+            <div class="game-status-bar" id="status-bar">
+                <div class="status-text" id="status-text">准备好后开始输入第一个字，计时开始！</div>
+            </div>
+
+            <div class="text-display" id="text-display">
+                <div id="target-text" class="target-text"></div>
+            </div>
+
+            <div class="input-area">
+                <textarea 
+                    id="user-input" 
+                    class="user-input" 
+                    placeholder="点击这里开始输入..."
+                    autocomplete="off"
+                    autocorrect="off"
+                    autocapitalize="off"
+                    spellcheck="false"
+                ></textarea>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+                <span id="progress-text" class="progress-text">0%</span>
+            </div>
+
+            <div class="game-actions" id="game-actions" style="display:none;">
+                <button id="restart-btn" class="btn btn-primary">再来一次</button>
+                <button id="next-level-btn" class="btn btn-success" style="display:none;">下一关</button>
+            </div>
+        </main>
+    </div>
+
+    <div id="result-modal" class="modal" style="display:none;">
+        <div class="modal-content">
+            <h2 id="result-grade" class="result-grade">S</h2>
+            <h3 id="result-title">训练完成！</h3>
+            <div class="result-stats">
+                <div class="result-item">
+                    <span class="result-label">打字速度</span>
+                    <span id="result-speed" class="result-value">0 字/分</span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">正确率</span>
+                    <span id="result-accuracy" class="result-value">0%</span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">错误次数</span>
+                    <span id="result-errors" class="result-value">0</span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">完成字数</span>
+                    <span id="result-words" class="result-value">0</span>
+                </div>
+                <div class="result-item">
+                    <span class="result-label">用时</span>
+                    <span id="result-time" class="result-value">0秒</span>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button id="modal-restart" class="btn btn-primary">再来一次</button>
+                <button id="modal-home" class="btn btn-secondary">返回主页</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/game.js"></script>
+</body>
+</html>

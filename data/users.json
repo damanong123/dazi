@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1777779263716,
+    "username": "a",
+    "password": "$2a$08$8C9bQauJ0/K8IAiNWuPUfOARtHqHQergpgH1FhUvxRHFrBLW.bNQS",
+    "createdAt": "2026-05-03T03:34:23.716Z"
+  },
+  {
+    "id": 1777779346671,
+    "username": "b",
+    "password": "$2a$08$ZVuhYMD8dHMXmMXZxJorrutO3TCw34.REl3p1GJTONhAhNcTPVw7.",
+    "createdAt": "2026-05-03T03:35:46.671Z"
+  }
+]
