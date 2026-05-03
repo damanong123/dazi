@@ -167,10 +167,10 @@ async function handleRegister(e) {
         await apiRequest('/api/register', 'POST', { username, password });
         errorMsg.textContent = '';
         
-        const loginResult = await apiRequest('/api/login', 'POST', { username, password });
-        setStoredUser({ id: loginResult.userId, username: loginResult.username }, loginResult.token);
-        
-        showDashboardSection();
+        document.getElementById('login-error').textContent = '注册成功！请使用新账号登录。';
+        document.getElementById('login-username').value = username;
+        document.getElementById('login-password').value = '';
+        switchAuthTab('login');
     } catch (error) {
         errorMsg.textContent = error.message;
     }

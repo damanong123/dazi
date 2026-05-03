@@ -10,5 +10,17 @@
     "username": "b",
     "password": "$2a$08$ZVuhYMD8dHMXmMXZxJorrutO3TCw34.REl3p1GJTONhAhNcTPVw7.",
     "createdAt": "2026-05-03T03:35:46.671Z"
+  },
+  {
+    "id": 1777779558384,
+    "username": "c",
+    "password": "$2a$08$7CVIW1oP/9aqYq1No0aSle7NlUibDIbMc8PbmYE2nNYscfrt3JtZy",
+    "createdAt": "2026-05-03T03:39:18.384Z"
+  },
+  {
+    "id": 1777779595153,
+    "username": "d",
+    "password": "$2a$08$qwzZsDWCpgZ/SkxyeRBO.e6yScn1jkKI3snvMNgk2kzN/OJN9NZWi",
+    "createdAt": "2026-05-03T03:39:55.153Z"
   }
 ]
